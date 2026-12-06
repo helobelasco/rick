@@ -1,4 +1,3 @@
-# rick
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -17,7 +16,7 @@
 
     <script>
         async function carregarPersonagens() {
-            // Onde o código chama a API
+            
             const resposta = await fetch('https://rickandmortyapi.com/api/character');
             const dados = await resposta.json();
             const container = document.getElementById('container');
